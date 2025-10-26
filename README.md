@@ -1,4 +1,7 @@
 ## Hi there 👋
+I am Salami Alesh
+
+Data Analytics Student | Excel | Power BI | Python
 
 <!--
 **Salamialesh/Salamialesh** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
